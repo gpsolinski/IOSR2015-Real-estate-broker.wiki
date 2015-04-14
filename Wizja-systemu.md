@@ -4,12 +4,12 @@ Aplikacja ma służyć do wystawiania ogłoszeń o sprzedaży mieszkań/domów. 
  
 ##Scenariusze i przypadki użycia
 
-###I Użytkownik rejestruje się w systemie.
+**I Użytkownik rejestruje się w systemie.**
   1. Użytkownik wybiera opcję stworzenia konta w systemie.
   2. Użytkownik podaje login, hasło, adres e-mail.
   3. Opcjonalnie, użytkownik podaje dokładne dane kontaktowe.
 
-###II Osoba zainterasowana sprzedażą domu/mieszkania wystawia za pomocą aplikacji klienckiej posiadłość na sprzedaż.
+**II Osoba zainterasowana sprzedażą domu/mieszkania wystawia za pomocą aplikacji klienckiej posiadłość na sprzedaż.**
   1. Użytkownik wybiera opcję wystawienia ogłoszenia sprzedaży nieruchomości.
     * Jeśli użytkownik jest niezalogowany, system przekierowuje na stronę logowania.
       + Jeśli użytkownik nie ma konta, Użytkownik rejestruje się w systemie.
@@ -17,11 +17,11 @@ Aplikacja ma służyć do wystawiania ogłoszeń o sprzedaży mieszkań/domów. 
   2. Użytkownik podaje podstawowe informacje o wystawianej nieruchomości.
     * Opcjonalnie użytkownik dodaje zdjęcia lub kolejne informacje.
 
-###III Osoba zainteresowana kupnem wyszukuje dostępne oferty.
+**III Osoba zainteresowana kupnem wyszukuje dostępne oferty.**
   1. Użytkownik wpisuje w pole tekstowe frazę, po której mają być dopasowane wyniki wyszukiwania.
   2. Opcjonalnie, użytkownik używa filtrów do zawężenia wyników wyszukiwania.
 
-###IV Osoba zainteresowana kupnem przegląda oferty i wybiera tą, którą jest zainteresowany.
+**IV Osoba zainteresowana kupnem przegląda oferty i wybiera tą, którą jest zainteresowany.**
   1. Osoba zainteresowana kupnem wyszukuje dostępne oferty.
   2. Użytkownik wybiera ofertę, którą jest zainteresowany.
     * Jeśli użytkownik jest niezalogowany, system przekierowuje na stronę logowania.
@@ -29,13 +29,13 @@ Aplikacja ma służyć do wystawiania ogłoszeń o sprzedaży mieszkań/domów. 
   3. Użytkownik czyta szczegóły ogłoszenia.
   4. Użytkownik zgłasza zainteresowanie ofertą, o czym system powiadamia sprzedawcę.
 
-###V Użytkownik wysyła wiadomość do sprzedającego odnośnie ogłoszenia.
+**V Użytkownik wysyła wiadomość do sprzedającego odnośnie ogłoszenia.**
   1. Użytkownik przegląda oferty i wybiera tą, którą jest zainteresowany.
   2. Użytkownik wysyła wiadomość do sprzedającego.
   3. Opcjonalnie sprzedający odpowiada.
   4. Kroki 3 i 4 mogą być powtarzane dowolną ilość razy.
 
-###VI Użytkownik sprzedający nieruchomość organizuje wydarzenie lub oglądanie w wyznaczonym dniu i godzinach.
+**VI Użytkownik sprzedający nieruchomość organizuje wydarzenie lub oglądanie w wyznaczonym dniu i godzinach.**
   1. Osoba zainterasowana sprzedażą domu/mieszkania wystawia za pomocą aplikacji klienckiej posiadłość na sprzedaż.
   2. Użytkownik wybiera opcję zorganizowania wydarzenia typu oglądanie domu.
   3. Użytkownik podaje dokładną datę i ramy czasowe wydarzenia.
