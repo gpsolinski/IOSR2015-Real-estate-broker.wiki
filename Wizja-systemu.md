@@ -13,7 +13,6 @@ I Osoba zainterasowana sprzedażą domu/mieszkania wystawia za pomocą aplikacji
     * Opcjonalnie użytkownik dodaje zdjęcia lub kolejne informacje.
 
 
-
 II Osoba zainteresowana kupnem przegląda oferty i wybiera ktorąś.
   1. Użytkownik przegląda oferty dostępne w systemie.
     * Może wyszukiwać ofert po frazie bądź innych kryteriach, lub wyświetlić wszystkie.
