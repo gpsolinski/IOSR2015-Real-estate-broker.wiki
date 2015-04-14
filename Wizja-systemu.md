@@ -41,6 +41,12 @@ Aplikacja ma służyć do wystawiania ogłoszeń o sprzedaży mieszkań/domów. 
   3. Użytkownik podaje dokładną datę i ramy czasowe wydarzenia.
   4. Opcjonalnie, użytkownik wybiera ilość czasu na jednego interesanta i podzielenie wydarzenia na sloty czasowe.
 
+**VII Użytkownik zapisuje się na oglądanie lokalu.
+  1. Użytkownik sprzedający nieruchomość organizuje wydarzenie lub oglądanie w wyznaczonym dniu i godzinach.
+  2. Osoba zainteresowana kupnem przegląda oferty i wybiera tą, którą jest zainteresowany.
+  3. Użytkownik zapisuje się na wolny termin.
+  4. Właściciel ogłoszenia zostaje o tym poinformowany.
+
    
 ##Architektura systemu
 
