@@ -27,7 +27,7 @@ Aplikacja ma służyć do wystawiania ogłoszeń o sprzedaży mieszkań/domów. 
     * Jeśli użytkownik jest niezalogowany, system przekierowuje na stronę logowania.
       + Jeśli użytkownik nie ma konta, Użytkownik rejestruje się w systemie.
   3. Użytkownik czyta szczegóły ogłoszenia.
-  4. Użytkownik zgłasza zainteresowanie ofertą, o czym system powiadamia sprzedawcę.
+  4. Opcjonalnie, użytkownik zgłasza zainteresowanie ofertą, o czym system powiadamia sprzedawcę.
 
 **V Użytkownik wysyła wiadomość do sprzedającego odnośnie ogłoszenia.**
   1. Użytkownik przegląda oferty i wybiera tą, którą jest zainteresowany.
