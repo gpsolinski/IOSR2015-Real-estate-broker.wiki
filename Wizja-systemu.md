@@ -78,8 +78,15 @@ Aplikacja ma służyć do wystawiania ogłoszeń o sprzedaży mieszkań/domów. 
 
 Aplikacja internetowa na bazie web service'u
 
-##Przegląd technologii
+##Techniki projektowe
+ Technika projektowa i użyta technologia:
+ *version control - będziemy używać systemu Git, repozytorium na GitHubie
+ *issue tracker - na Githubie
+ *testy jednostkowe - JUnit
+ *budowanie projektu - Maven
 
+##Przegląd technologii
+ 
 **Apache Camel**
 zapewnia obiektową implementacją Eterprise Integration Patterns, używając API (albo Domain Specific Language) do konfiguaracji zasad routingu i pośrednictwa.
 Nie potrzebuje plików konfiguracyjnych w XMLu (ale jest to wspierane).
