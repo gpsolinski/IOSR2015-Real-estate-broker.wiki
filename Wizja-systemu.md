@@ -79,7 +79,7 @@ Aplikacja ma służyć do wystawiania ogłoszeń o sprzedaży mieszkań/domów. 
 System będzie się składał z dwóch podstawowych części: Klient oraz Serwer.
 
 **Klient**
-Będzie to aplikacja desktopowa umożliwiająca, w zależności od typu zalogowanego użytkownika, przeglądanie ofert sprzedaży lub ich dodawanie oraz kontakt sprzedawcy z zainteresowanym, dodawanie i dołączanie do wydarzeń. Klient będzie się kontaktował z brokerem za pomocą wiadomości SOAP. Klasy klienta będą generowane z pliku wsdl dostarczonego wraz z serwerem. Aplikacja kliencka będzie się składała z:
+Będzie to aplikacja webowa umożliwiająca, w zależności od typu zalogowanego użytkownika, przeglądanie ofert sprzedaży lub ich dodawanie oraz kontakt sprzedawcy z zainteresowanym, dodawanie i dołączanie do wydarzeń. Klient będzie się kontaktował z brokerem za pomocą wiadomości SOAP. Klasy klienta będą generowane z pliku wsdl dostarczonego wraz z serwerem. Aplikacja kliencka będzie się składała z:
 - Moduł logowania
 - Moduł dodawania ofert
 - Moduł przeglądania ofert
