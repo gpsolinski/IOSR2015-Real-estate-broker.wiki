@@ -80,10 +80,10 @@ Aplikacja internetowa na bazie web service'u
 
 ##Techniki projektowe
  Technika projektowa i użyta technologia:
- *version control - będziemy używać systemu Git, repozytorium na GitHubie
- *issue tracker - na Githubie
- *testy jednostkowe - JUnit
- *budowanie projektu - Maven
+ * version control - będziemy używać systemu Git, repozytorium na GitHubie
+ * issue tracker - na Githubie
+ * testy jednostkowe - JUnit
+ * budowanie projektu - Maven
 
 ##Przegląd technologii
  
