@@ -77,10 +77,20 @@ Aplikacja ma służyć do wystawiania ogłoszeń o sprzedaży mieszkań/domów. 
 ##Architektura systemu
 
 System będzie się składał z dwóch podstawowych części: Klient oraz Serwer.
-* Klient będzie to aplikacja desktopowa umożliwiająca, w zależności od typu zalogowanego użytkownika, przeglądanie ofert sprzedaży lub ich dodawanie oraz kontakt sprzedawcy z zainteresowanym, dodawanie i dołączanie do wydarzeń.
-* Serwer będzie aplikacją zajmującą się odbieraniem dodawanych ofert od aplikacji klienckich, zapisywaniem ofert do bazy oraz rozsyłaniem tych ofert do wszystkich aktywnych aplikacji klienckich. Serwer będzie się składał z brokera, przez który będą się kontaktować aplikacje klienckie, z bazy danych SQL w której będą zapisywane wszystkie oferty oraz z systemu, który będzie odpowiadał za połączenie brokera z bazą danych oraz będzie obsługiwał zapytania i komunikaty. System serwera będzie działał w środowisku Apache Karaf.
 
-Klient będzie się kontaktował z brokerem za pomocą wiadomości SOAP. Klasy klienta będą generowane z pliku wsdl dostarczonego wraz z serwerem. 
+**Klient**
+Będzie to aplikacja desktopowa umożliwiająca, w zależności od typu zalogowanego użytkownika, przeglądanie ofert sprzedaży lub ich dodawanie oraz kontakt sprzedawcy z zainteresowanym, dodawanie i dołączanie do wydarzeń. Klient będzie się kontaktował z brokerem za pomocą wiadomości SOAP. Klasy klienta będą generowane z pliku wsdl dostarczonego wraz z serwerem. Aplikacja kliencka będzie się składała z:
+- Moduł logowania
+- Moduł dodawania ofert
+- Moduł przeglądania ofert
+- Moduł wiadomości
+- Moduł wydarzeń
+
+**Serwer**
+Będzie to aplikacja zajmująca się odbieraniem dodawanych ofert od aplikacji klienckich, zapisywaniem ofert do bazy danych oraz rozsyłaniem tych ofert do wszystkich aktywnych aplikacji klienckich. Serwer będzie się składał z:
+* brokera, przez który będą się kontaktować aplikacje klienckie
+* bazy danych SQL w której będą zapisywane wszystkie oferty
+* systemu, który będzie odpowiadał za połączenie brokera z bazą danych oraz będzie obsługiwał zapytania i komunikaty. System będzie zawierał moduły: Moduł logowania, Moduł obsługi dodawanych ofert, Moduł obsługi przeglądania ofert, Moduł wiadomości, Moduł wydarzeń
 
 ##Techniki projektowe
  Technika projektowa i użyta technologia:
