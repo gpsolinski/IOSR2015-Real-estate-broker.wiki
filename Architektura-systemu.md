@@ -16,3 +16,7 @@ Możemy wyszczególnić mniejsze moduły, które wykazują pomiędzy sobą inter
 Poniżej przedstawiono model architektury z wyszczególnieniem technologii, które są używane w poszczególnych modułach i interakcją między nimi.
 
 ![Architektura](http://student.agh.edu.pl/~dojarosz/IOSR2015/architektura.jpg)
+
+Baza danych:
+
+W bazie danych chcemy przechowywać użytkowników, ich ogłoszenia oraz wiadomości jakie dostajemy od użytkowników naszego systemu. Baza posiada 3 tabelę w relacjach przedstawionych na poniższym diagramie.
