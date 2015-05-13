@@ -19,4 +19,6 @@ Poniżej przedstawiono model architektury z wyszczególnieniem technologii, któ
 
 Baza danych:
 
-W bazie danych chcemy przechowywać użytkowników, ich ogłoszenia oraz wiadomości jakie dostajemy od użytkowników naszego systemu. Baza posiada 3 tabelę w relacjach przedstawionych na poniższym diagramie.
+W bazie danych chcemy przechowywać użytkowników, ich ogłoszenia oraz wiadomości, dostarczone do naszego systemu. Baza posiada cztery tabele, będące w relacjach przedstawionych na poniższym diagramie.
+
+![Schemat bazy danych](http://student.agh.edu.pl/~dojarosz/IOSR2015/baza.jpg)
