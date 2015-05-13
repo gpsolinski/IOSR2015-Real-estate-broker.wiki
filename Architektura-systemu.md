@@ -1,0 +1,16 @@
+System składa się z następujących komponentów:
+* modułu klienckiego;
+* podystemu przechowywania danych.
+
+Ilość instancji modułu klienckiego zależy od ilości klientów, którzy uruchamiają system. Natomiast instancja przechowywania danych jest jedna i znajduje się na serwerze.
+
+Podsystem przechowywania danych stanowi podłączona Centralna Baza Danych (Database System).
+
+Możemy wyszczególnić mniejsze moduły, które wykazują pomiędzy sobą interakcję:
+* moduł odbierania wiadomości xml od klienta (Apache CXF);
+* konwerter wiadomości xml na obiekty ActiveMQ (Active Camel);
+* moduł nasłuchiwania i przekazywania ofert sprzedaży/wynajmu (ActiveMQ, implementacja przy użyciu topiców, implementacja przy użyciu kolejek);
+* moduł logowania użytkownika (ActiveMQ, przy użyciu kolejek).
+
+Poniżej przedstawiono model architektury z wyszczególnieniem technologii, które są używane w poszczególnych modułach i interakcją między nimi.
+
