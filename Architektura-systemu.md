@@ -1,6 +1,7 @@
+##Architektura
 System składa się z następujących komponentów:
 * modułu klienckiego;
-* podystemu przechowywania danych.
+* podsystemu przechowywania danych.
 
 Ilość instancji modułu klienckiego zależy od ilości klientów, którzy uruchamiają system. Natomiast instancja przechowywania danych jest jedna i znajduje się na serwerze.
 
@@ -17,7 +18,7 @@ Poniżej przedstawiono model architektury z wyszczególnieniem technologii, któ
 
 ![Architektura](http://student.agh.edu.pl/~dojarosz/IOSR2015/architektura.jpg)
 
-Baza danych:
+##Baza danych:
 
 W bazie danych chcemy przechowywać użytkowników, ich ogłoszenia oraz wiadomości, dostarczone do naszego systemu. Baza posiada cztery tabele, będące w relacjach przedstawionych na poniższym diagramie.
 
