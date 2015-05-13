@@ -10,7 +10,8 @@ Możemy wyszczególnić mniejsze moduły, które wykazują pomiędzy sobą inter
 * moduł odbierania wiadomości xml od klienta (Apache CXF);
 * konwerter wiadomości xml na obiekty ActiveMQ (Active Camel);
 * moduł nasłuchiwania i przekazywania ofert sprzedaży/wynajmu (ActiveMQ, implementacja przy użyciu topiców, implementacja przy użyciu kolejek);
-* moduł logowania użytkownika (ActiveMQ, przy użyciu kolejek).
+* webservice umożliwiający logowanie/ rejestrowanie użytkownika oraz wybieranie preferencji ofert.
+* dostarczenie nowemu użytkownikowi ogłoszeń z bazy danych (ActiveMQ, przy użyciu kolejek).
 
 Poniżej przedstawiono model architektury z wyszczególnieniem technologii, które są używane w poszczególnych modułach i interakcją między nimi.
 
