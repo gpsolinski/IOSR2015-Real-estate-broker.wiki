@@ -18,8 +18,19 @@ Poniżej przedstawiono model architektury z wyszczególnieniem technologii, któ
 
 ![Architektura](http://student.agh.edu.pl/~dojarosz/IOSR2015/architektura.jpg)
 
-##Baza danych:
+##Baza danych
 
-W bazie danych chcemy przechowywać użytkowników, ich ogłoszenia oraz wiadomości, dostarczone do naszego systemu. Baza posiada cztery tabele, będące w relacjach przedstawionych na poniższym diagramie.
+W bazie danych chcemy przechowywać użytkowników, ich ogłoszenia oraz wiadomości, dostarczone do naszego systemu. Baza posiada trzy tabele, będące w relacjach przedstawionych na poniższym diagramie.
 
 ![Schemat bazy danych](http://student.agh.edu.pl/~dojarosz/IOSR2015/baza.jpg)
+
+###Tabela Message
+Zawiera istotne informacje na temat wiadomości przesyłanej Użytkownikowi o ofercie, która jest w zakresie jego zainteresowań (_topic_). Zawiera odniesienia do nadawcy i adresata wiadomości (_sender_ oraz _recipient_), odniesienie do oferty, której tyczy się wiadomość (_estateOffer_), czasie wysłania (_sendTime) oraz treść wiadomości (_content_). Każda wiadomość zawiera również numer porządkowy konwersacji (_conversationId_).
+
+###Tabela User
+Przechowuje informacje na temat zarejestrowanego Użytkownika w systemie. Przechowuje unikalną nazwę identyfikacyjną, która reprezentuje Użytkownika (_login_), jego imię i nazwisko (_firstName_, _lastName_), adres skrzynki elektronicznej (_email_) oraz numer telefonu (_phoneNumber_).
+
+###Tabela EstateOffer
+Zawiera informacje na temat wystawionej oferty kupna/sprzedaży nieruchomości w systemie. Przechowuje odniesienia do właściciela oferty (_owner_), tytuł oferty (_title_), datę wystawienia oferty i wygaszenia oferty w systemie (_creationTime_, _validTime_) oraz informacje dotyczące samej nieruchomości: typ nieruchomości (_estateType_), opis (_description_), całkowity metraż (_totalArea_), metraż użytkowy (_livingArea_), metraż gruntowy (_frontYardArea_, _bachYardArea_), liczba sypialni (_numberOfBedroms_), liczba kondygnacji (_numberOfFloors_), numer piętra (_floorNumber_), informację na temat kuchni oddzielnej (nie w aneksie - _seperateKitchen_) oraz liczbę miejsc postojowych (_garageForCars_).
+
+**EstateType** jest typem wyliczeniowym posiadającym dwie właściwości _APARTAMENT_ oraz _HOUSE_.
