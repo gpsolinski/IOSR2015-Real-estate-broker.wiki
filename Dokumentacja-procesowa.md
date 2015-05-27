@@ -13,11 +13,11 @@ Poniżej opisujemy przyjęte na początku wymagania, dotyczące realizowanej apl
 * możliwość wysłania zapytania do Sprzedającego;
 * dodawanie wydarzeń oglądania domu/mieszkania.
 
-##Wymagania niefunkcjonalne
+###Wymagania niefunkcjonalne
 * szybkość działania
 * interfejs graficzny użytkownika
 
-#Ocena ryzyka
+##Ocena ryzyka
 Analiza wykonywalności produktu skupiła się głównie na realizacji czasowej.
 Potencjalnymi zagrożeniami dla projektu mogą być:
 * zbyt mała ilość czasu na zadany poziom skomplikowania projektu;
@@ -27,3 +27,32 @@ Potencjalnymi zagrożeniami dla projektu mogą być:
 * zmiana wymagań w trakcie realizacji;
 * niespójności lub braki w dokumentacji.
 
+##Przebieg prac
+Poniżej opisano proces tworzenia systemu od początku prac, przez konfigurację do krystalizacji ostatecznej wersji, dostarczonej w tym projekcie.
+**Przyjęta metodologia**
+Projekt realizowano zgodnie z założeniami metodologii przyrostowej. W tym celu organizowano spotkania zespołowe, pracę nad projektem dzielono na mniejsze taski, zastosowano również metodę pair programming.
+
+Przy tworzeniu projektu zastosowano pomocnicze narzędzia i technologie:
+* JUnit, ułatwiający realizację testów jednostkowych;
+* Maven, realizujący spójność w budowaniu projektu;
+* issue tracker, udostępniony na serwerze GitHub.
+
+Zdecydowano realizować projekt w oparciu o system kontroli wersji, dostarczonego przez GitHub.
+
+**Rozpoczęcie projektu**
+##Przegląd użytych technologii
+***Apache Camel**
+zapewnia obiektową implementację Enterprise Integration Patterns, używają API (albo Domain Specific Language) do konfiguaracji zasad routingu i pośrednictwa.
+Nie potrzebuje plików konfiguracyjnych w XMLu (ale jest to wspierane).
+***Apache ActiveMQ**
+Open-sourcowy broker wiadomości napisany w Javie z pełnym klientem JMS. Wpiera komunikację z więcej niż ednym klientem/serwerem. Komunikacja jest zarządzana przy użyciu takich featurów:
+* tworzenie klastrów
+* korzystania z dowolnej bazy danych
+* JMS
+* pamięci wirtualnej, podręcznej i journal persistency
+
+Używa Apache ServiceMix, Mule, ale również Apache Camel, Apache CXF.
+***Apache CXF**
+// dopisac
+***OSGi**
+pomaga wyspecyfikować system modułowy i platformy serwisowe w Javie, implowanelementując gotowe dynamiczne komponenty modelu. Aplikacje i komponenty, pochodzą z tzw. bundli, które mogą być zainstalowane, zastopowane, uruchomione lub odinstalowane. Cykl życia aplikacji jest zaimplementowany zgodnie z ustalonymi zasadami. Serwis rejestracyjny bundli umożliwia odnalezienie najnowszej implementacji serwisu, usunięcie serwisu lub płynną adaptację najnowszej paczki.
