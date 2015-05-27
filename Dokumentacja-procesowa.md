@@ -39,12 +39,11 @@ Przy tworzeniu projektu zastosowano pomocnicze narzędzia i technologie:
 
 Zdecydowano realizować projekt w oparciu o system kontroli wersji, dostarczonego przez GitHub.
 
-**Rozpoczęcie projektu**
 ##Przegląd użytych technologii
-***Apache Camel**
+* **Apache Camel**
 zapewnia obiektową implementację Enterprise Integration Patterns, używają API (albo Domain Specific Language) do konfiguaracji zasad routingu i pośrednictwa.
 Nie potrzebuje plików konfiguracyjnych w XMLu (ale jest to wspierane).
-***Apache ActiveMQ**
+* **Apache ActiveMQ**
 Open-sourcowy broker wiadomości napisany w Javie z pełnym klientem JMS. Wpiera komunikację z więcej niż ednym klientem/serwerem. Komunikacja jest zarządzana przy użyciu takich featurów:
 * tworzenie klastrów
 * korzystania z dowolnej bazy danych
@@ -52,7 +51,19 @@ Open-sourcowy broker wiadomości napisany w Javie z pełnym klientem JMS. Wpiera
 * pamięci wirtualnej, podręcznej i journal persistency
 
 Używa Apache ServiceMix, Mule, ale również Apache Camel, Apache CXF.
-***Apache CXF**
+* **Apache CXF**
 // dopisac
-***OSGi**
+* **OSGi**
 pomaga wyspecyfikować system modułowy i platformy serwisowe w Javie, implowanelementując gotowe dynamiczne komponenty modelu. Aplikacje i komponenty, pochodzą z tzw. bundli, które mogą być zainstalowane, zastopowane, uruchomione lub odinstalowane. Cykl życia aplikacji jest zaimplementowany zgodnie z ustalonymi zasadami. Serwis rejestracyjny bundli umożliwia odnalezienie najnowszej implementacji serwisu, usunięcie serwisu lub płynną adaptację najnowszej paczki.
+
+##Testy aplikacji
+//uzupełnić
+
+##Podsumowanie procesu projektowego
+Czas procesu projektowego był ograniczony. Większość założonych celów zostało zrealizowane, poza funkcjonalnością dodawania wydarzeń oglądania mieszkania. System działa sprawnie o czym świadczą testy przedstawione w poprzednim punkcie.
+
+##Podział prac
+* Michał Adamczyk - opis architektury, implementacja części modelu, prezentacja;
+* Dawid Czech - notatki ze spotkań, opis architektury, implementacja części realizującej kontakt z klientem;
+* Dorota Jarosz-Tatara - notatki ze spotkań, dokumentacja procesowa, opis architektury, przyjętych technologii, prezentacja;
+* Grzegorz Soliński - notatki ze spotkań, opis wizji produktu, przypadków użycia, implementacja modelu, część persystencji oraz testy systemu.
