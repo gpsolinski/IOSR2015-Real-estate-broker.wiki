@@ -29,7 +29,8 @@ Potencjalnymi zagrożeniami dla projektu mogą być:
 
 ##Przebieg prac
 Poniżej opisano proces tworzenia systemu od początku prac, przez konfigurację do krystalizacji ostatecznej wersji, dostarczonej w tym projekcie.
-**Przyjęta metodologia**
+
+##Przyjęta metodologia
 Projekt realizowano zgodnie z założeniami metodologii przyrostowej. W tym celu organizowano spotkania zespołowe, pracę nad projektem dzielono na mniejsze taski, zastosowano również metodę pair programming.
 
 Przy tworzeniu projektu zastosowano pomocnicze narzędzia i technologie:
@@ -57,7 +58,7 @@ Używa Apache ServiceMix, Mule, ale również Apache Camel, Apache CXF.
 pomaga wyspecyfikować system modułowy i platformy serwisowe w Javie, implowanelementując gotowe dynamiczne komponenty modelu. Aplikacje i komponenty, pochodzą z tzw. bundli, które mogą być zainstalowane, zastopowane, uruchomione lub odinstalowane. Cykl życia aplikacji jest zaimplementowany zgodnie z ustalonymi zasadami. Serwis rejestracyjny bundli umożliwia odnalezienie najnowszej implementacji serwisu, usunięcie serwisu lub płynną adaptację najnowszej paczki.
 
 ##Testy aplikacji
-//uzupełnić
+![Testy](http://student.agh.edu.pl/~dojarosz/IOSR2015/testy.jpg)
 
 ##Podsumowanie procesu projektowego
 Czas procesu projektowego był ograniczony. Większość założonych celów zostało zrealizowane, poza funkcjonalnością dodawania wydarzeń oglądania mieszkania. System działa sprawnie o czym świadczą testy przedstawione w poprzednim punkcie.
