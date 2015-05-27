@@ -1,18 +1,31 @@
-##Architektura
-System składa się z następujących komponentów:
-* modułu klienckiego;
-* podsystemu przechowywania danych.
+##Architektura systemu
+
+System będzie się składał z dwóch podstawowych części: Klient oraz Serwer z podsystemem przechowywania danych. 
+
+**Klient**
+Będzie to aplikacja webowa umożliwiająca, w zależności od typu zalogowanego użytkownika, przeglądanie ofert sprzedaży lub ich dodawanie oraz kontakt sprzedawcy z zainteresowanym, dodawanie i dołączanie do wydarzeń. Klient będzie się kontaktował z brokerem za pomocą wiadomości SOAP. Klasy klienta będą generowane z pliku wsdl dostarczonego wraz z serwerem. Aplikacja kliencka będzie się składała z:
+- Moduł logowania
+- Moduł dodawania ofert
+- Moduł przeglądania ofert
+- Moduł wiadomości
+- Moduł wydarzeń
 
 Ilość instancji modułu klienckiego zależy od ilości klientów, którzy uruchamiają system. Natomiast instancja przechowywania danych jest jedna i znajduje się na serwerze.
 
-Podsystem przechowywania danych stanowi podłączona Centralna Baza Danych (Database System).
+**Serwer**
+Będzie to aplikacja zajmująca się odbieraniem dodawanych ofert od aplikacji klienckich, zapisywaniem ofert do bazy danych oraz rozsyłaniem tych ofert do wszystkich aktywnych aplikacji klienckich. Serwer będzie się składał z:
+* brokera, przez który będą się kontaktować aplikacje klienckie
+* bazy danych SQL w której będą zapisywane wszystkie oferty
+* systemu, który będzie odpowiadał za połączenie brokera z bazą danych oraz będzie obsługiwał zapytania i komunikaty. System będzie zawierał moduły: Moduł logowania, Moduł obsługi dodawanych ofert, Moduł obsługi przeglądania ofert, Moduł wiadomości, Moduł wydarzeń
 
-Możemy wyszczególnić mniejsze moduły, które wykazują pomiędzy sobą interakcję:
+Ze względu na użyte technologie możemy wyszczególnić mniejsze moduły, które wykazują pomiędzy sobą interakcję:
 * moduł odbierania wiadomości xml od klienta (Apache CXF);
 * konwerter wiadomości xml na obiekty ActiveMQ (Active Camel);
 * moduł nasłuchiwania i przekazywania ofert sprzedaży/wynajmu (ActiveMQ, implementacja przy użyciu topiców, implementacja przy użyciu kolejek);
 * webservice umożliwiający logowanie/ rejestrowanie użytkownika oraz wybieranie preferencji ofert.
 * dostarczenie nowemu użytkownikowi ogłoszeń z bazy danych (ActiveMQ, przy użyciu kolejek).
+
+Podsystem przechowywania danych stanowi podłączona Centralna Baza Danych (Database System).
 
 Poniżej przedstawiono model architektury z wyszczególnieniem technologii, które są używane w poszczególnych modułach i interakcją między nimi.
 
